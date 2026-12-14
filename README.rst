@@ -193,6 +193,7 @@ Intersphinx packages
 
 | `aiohttp <https://docs.aiohttp.org/en/stable/>`_
 | `attrs <https://www.attrs.org/en/stable/>`_
+| `bs4 <https://beautiful-soup-4.readthedocs.io/en/latest/>`_
 | `coverage <https://coverage.readthedocs.io/en/latest>`_
 | `cryptography <https://cryptography.io/en/latest/>`_
 | `cssselect <https://cssselect.readthedocs.io/en/stable/>`_
@@ -200,8 +201,11 @@ Intersphinx packages
 | `dateparser <https://dateparser.readthedocs.io/en/stable/>`_
 | `form2request <https://form2request.readthedocs.io/en/stable/>`_
 | `formasaurus <https://formasaurus.readthedocs.io/en/stable/>`_
+| `httpx2 <https://pydantic.dev/docs/httpx2/>`_
 | `itemloaders <https://itemloaders.readthedocs.io/en/stable/>`_
+| `ipython <https://ipython.readthedocs.io/en/stable/>`_
 | `jinja <https://jinja.palletsprojects.com/en/stable/>`_
+| `logfire <https://pydantic.dev/docs/logfire/>`_
 | `lxml <https://lxml.de/apidoc/>`_
 | `multidict <https://multidict.aio-libs.org/en/stable/>`_
 | `niquests <https://niquests.readthedocs.io/en/latest/>`_
@@ -209,6 +213,7 @@ Intersphinx packages
 | `parsel <https://parsel.readthedocs.io/en/stable/>`_
 | `platformdirs <https://platformdirs.readthedocs.io/en/latest/>`_
 | `pydantic <https://docs.pydantic.dev/latest/>`_
+| `pydantic-ai <https://pydantic.dev/docs/ai/>`_
 | `pypug <https://packaging.python.org/en/latest/>`_
 | `pytest <https://docs.pytest.org/en/stable/>`_
 | `python-scrapinghub <https://python-scrapinghub.readthedocs.io/en/stable/>`_
@@ -223,10 +228,12 @@ Intersphinx packages
 | `shub-image <https://shub-image.readthedocs.io/en/stable/>`_
 | `sphinx <https://www.sphinx-doc.org/en/master>`_
 | `spidermon <https://spidermon.readthedocs.io/en/stable/>`_
+| `splash <https://splash.readthedocs.io/en/stable/>`_
 | `tenacity <https://tenacity.readthedocs.io/en/latest>`_
 | `tox <https://tox.wiki/en/latest/>`_
 | `twisted <https://docs.twisted.org/en/stable/>`_ (and `twistedapi <https://docs.twisted.org/en/stable/api/>`_)
 | `url-matcher <https://url-matcher.readthedocs.io/en/stable/>`_
+| `urllib3 <https://urllib3.readthedocs.io/en/stable/>`_
 | `w3lib <https://w3lib.readthedocs.io/en/stable/>`_
 | `web-poet <https://web-poet.readthedocs.io/en/stable/>`_
 | `websockets <https://websockets.readthedocs.io/en/stable/>`_
